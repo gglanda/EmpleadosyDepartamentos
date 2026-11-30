@@ -1,0 +1,44 @@
+{
+  "departamentos" : [ {
+    "id" : 1,
+    "nombre" : "Ventas",
+    "localidad" : "Jaca"
+  }, {
+    "id" : 2,
+    "nombre" : "Producción",
+    "localidad" : "Jaca"
+  }, {
+    "id" : 3,
+    "nombre" : "Informática",
+    "localidad" : "Sabiñánigo"
+  }, {
+    "id" : 4,
+    "nombre" : "Compras",
+    "localidad" : "Sabiñánigo"
+  } ],
+  "empleados" : [ {
+    "nombre" : "Maria",
+    "sueldo" : 14500.0,
+    "año" : 1999,
+    "antiguedad" : "2010-10-12",
+    "idDep" : 4
+  }, {
+    "nombre" : "Juan Álvarez",
+    "sueldo" : 25000.0,
+    "año" : 2001,
+    "antiguedad" : "2026-11-30",
+    "idDep" : 1
+  }, {
+    "nombre" : "Sara Gracia",
+    "sueldo" : 28000.0,
+    "año" : 2000,
+    "antiguedad" : "2026-11-30",
+    "idDep" : 2
+  }, {
+    "nombre" : "Juan Álvarez",
+    "sueldo" : 35000.0,
+    "año" : 1980,
+    "antiguedad" : "2026-11-30",
+    "idDep" : 3
+  } ]
+}
