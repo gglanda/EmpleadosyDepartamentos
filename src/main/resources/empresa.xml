@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<empresa>
+    <departamentos>
+        <departamento id="1">
+            <nombre>Ventas</nombre>
+            <localidad>Jaca</localidad>
+        </departamento>
+        <departamento id="2">
+            <nombre>Producción</nombre>
+            <localidad>Jaca</localidad>
+        </departamento>
+        <departamento id="3">
+            <nombre>Informática</nombre>
+            <localidad>Sabiñánigo</localidad>
+        </departamento>
+        <departamento id="4">
+            <nombre>Compras</nombre>
+            <localidad>Sabiñánigo</localidad>
+        </departamento>
+    </departamentos>
+    <empleados>
+        <empleado>
+            <nombre>Maria</nombre>
+            <sueldo>14500.0</sueldo>
+            <anioNacimiento>1999</anioNacimiento>
+            <antiguedad>2010-10-12</antiguedad>
+            <idDep>4</idDep>
+        </empleado>
+        <empleado>
+            <nombre>Juan Álvarez</nombre>
+            <sueldo>25000.0</sueldo>
+            <anioNacimiento>2001</anioNacimiento>
+            <antiguedad>2026-11-30</antiguedad>
+            <idDep>1</idDep>
+        </empleado>
+        <empleado>
+            <nombre>Sara Gracia</nombre>
+            <sueldo>28000.0</sueldo>
+            <anioNacimiento>2000</anioNacimiento>
+            <antiguedad>2026-11-30</antiguedad>
+            <idDep>2</idDep>
+        </empleado>
+        <empleado>
+            <nombre>Juan Álvarez</nombre>
+            <sueldo>35000.0</sueldo>
+            <anioNacimiento>1980</anioNacimiento>
+            <antiguedad>2026-11-30</antiguedad>
+            <idDep>3</idDep>
+        </empleado>
+    </empleados>
+</empresa>
